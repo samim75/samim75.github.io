@@ -1,0 +1,5 @@
+# InvoiceEasy app-ads.txt
+# Replace pub-0000000000000000 with your real AdMob Publisher ID from:
+# AdMob Console -> Settings -> Account information -> Publisher ID
+# Then upload this file to the root of your developer website (e.g., https://<username>.github.io/app-ads.txt)
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
